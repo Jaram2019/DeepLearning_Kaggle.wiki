@@ -12,3 +12,4 @@ Welcome to the DeepLearning_Kaggle wiki!
 [200107](https://github.com/Jaram2019/DeepLearning_Kaggle/wiki/200107)  
 [200115](https://github.com/Jaram2019/DeepLearning_Kaggle/wiki/200115)  
 [200121](https://github.com/Jaram2019/DeepLearning_Kaggle/wiki/200121)  
+[200129](https://github.com/Jaram2019/DeepLearning_Kaggle/wiki/200129)  
